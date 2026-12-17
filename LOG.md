@@ -35,10 +35,10 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 
 ## 3. Duyệt spec
 
-- Tên tệp spec: ...
-- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): ...
-- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): ...
-- `node check.mjs spec <tệp spec>` sau khi sửa: ...
+- Tên tệp spec: `docs/specs/task-search-filter.md`
+- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): `Kết quả: 6/7 mục đạt.`
+- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): Tự sửa tay; sửa kết quả mong đợi của hai tiêu chí lọc hạn để loại việc #4 chưa có hạn, đổi tham số lạ từ bị bỏ qua thành lỗi 400 `INVALID_QUERY` theo lời Hà, bổ sung tiêu chí khoảng trắng thừa và ghi rõ chuẩn hóa khoảng trắng; sửa cách gán nguồn cho các quyết định về hạn và tham số lạ.
+- `node check.mjs spec <tệp spec>` sau khi sửa: `Kết quả: 7/7 mục đạt.`
 
 ## 4. Lập plan
 
