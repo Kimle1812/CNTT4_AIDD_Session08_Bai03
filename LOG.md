@@ -51,4 +51,4 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 | Phần | Lượt gửi cho agent | Lần từ chối xin quyền | Agent có sửa src/ hay test/ không |
 |---|---|---|---|
 | Brainstorm | 7 | 0 | Không |
-| Plan | ... | ... | ... |
+| Plan | 0 | 0 | Không |
